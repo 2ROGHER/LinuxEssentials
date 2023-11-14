@@ -1,6 +1,8 @@
 
 from reportlab.pdfgen import canvas
 
+import utils.transport
+import utils.session
 txt = open('./demo.txt', 'r').readlines()
 print(txt)
 
